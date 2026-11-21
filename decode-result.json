@@ -1,0 +1,607 @@
+{
+  "source": "CEHM, CMXV.34.3344.1, 15 June 1914",
+  "cipher_blocks": [
+    [
+      99,
+      16,
+      85,
+      66,
+      61,
+      55,
+      24,
+      87,
+      96,
+      28,
+      12,
+      66,
+      34,
+      94
+    ],
+    [
+      61,
+      96,
+      84,
+      20,
+      16,
+      28,
+      39,
+      12,
+      33,
+      16,
+      37,
+      96,
+      31
+    ],
+    [
+      50,
+      62,
+      51,
+      67,
+      95,
+      36,
+      85
+    ],
+    [
+      32,
+      12,
+      82,
+      15,
+      66,
+      14,
+      67,
+      99,
+      10,
+      85,
+      65,
+      12,
+      22,
+      92,
+      36,
+      16,
+      21
+    ]
+  ],
+  "cribs_as_block_offset_phrase": [
+    [
+      0,
+      3,
+      "ACOMPAÑEAUD"
+    ],
+    [
+      1,
+      0,
+      "CAMPAÑ"
+    ],
+    [
+      2,
+      0,
+      "PELIGRO"
+    ],
+    [
+      3,
+      0,
+      "VENGADICHO"
+    ]
+  ],
+  "pencil_key": {
+    "10": "H",
+    "12": "E",
+    "14": "D",
+    "15": "G",
+    "16": "A",
+    "20": "P",
+    "24": "M",
+    "28": "Ñ",
+    "32": "V",
+    "34": "U",
+    "36": "R",
+    "50": "P",
+    "51": "L",
+    "55": "O",
+    "61": "C",
+    "62": "E",
+    "66": "A",
+    "67": "I",
+    "82": "N",
+    "84": "M",
+    "85": "O",
+    "87": "P",
+    "94": "D",
+    "95": "G",
+    "96": "A",
+    "99": "C"
+  },
+  "row_families_and_known_columns": [
+    [
+      [
+        1,
+        6,
+        9
+      ],
+      {
+        "2": "E",
+        "6": "A",
+        "5": "G",
+        "4": "D",
+        "0": "H",
+        "9": "C",
+        "1": "C",
+        "7": "I"
+      }
+    ],
+    [
+      [
+        2,
+        5,
+        8
+      ],
+      {
+        "7": "P",
+        "4": "M",
+        "5": "O",
+        "2": "N",
+        "8": "Ñ",
+        "0": "P",
+        "1": "L"
+      }
+    ],
+    [
+      [
+        3
+      ],
+      {
+        "4": "U",
+        "6": "R",
+        "2": "V"
+      }
+    ]
+  ],
+  "row_pairs_and_confirmed_columns": [
+    [
+      1,
+      6,
+      [
+        2,
+        6
+      ]
+    ],
+    [
+      1,
+      9,
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    [
+      2,
+      5,
+      [
+        0
+      ]
+    ],
+    [
+      2,
+      8,
+      [
+        4
+      ]
+    ],
+    [
+      5,
+      8,
+      [
+        5
+      ]
+    ],
+    [
+      6,
+      9,
+      [
+        6
+      ]
+    ]
+  ],
+  "pencil_only_output": [
+    "CAOACOMPAÑEAUD",
+    "CAMPAÑ[39]E[33]A[37]A[31]",
+    "PELIGRO",
+    "VENGADICHO[65]E[22][92]RA[21]"
+  ],
+  "projected_output": [
+    "CAOACOMPAÑEAUD",
+    "CAMPAÑ[39]E[33]A[37]A[31]",
+    "PELIGRO",
+    "VENGADICHOGENERAL"
+  ],
+  "projected_values_used_in_telegram": {
+    "21": "L",
+    "22": "N",
+    "65": "G",
+    "92": "E"
+  },
+  "leave_one_code_out": {
+    "12": {
+      "observed": "E",
+      "predicted_without_code": "E"
+    },
+    "14": {
+      "observed": "D",
+      "predicted_without_code": "D"
+    },
+    "15": {
+      "observed": "G",
+      "predicted_without_code": "G"
+    },
+    "16": {
+      "observed": "A",
+      "predicted_without_code": "A"
+    },
+    "20": {
+      "observed": "P",
+      "predicted_without_code": "P"
+    },
+    "24": {
+      "observed": "M",
+      "predicted_without_code": "M"
+    },
+    "50": {
+      "observed": "P",
+      "predicted_without_code": "P"
+    },
+    "55": {
+      "observed": "O",
+      "predicted_without_code": "O"
+    },
+    "62": {
+      "observed": "E",
+      "predicted_without_code": "E"
+    },
+    "66": {
+      "observed": "A",
+      "predicted_without_code": "A"
+    },
+    "84": {
+      "observed": "M",
+      "predicted_without_code": "M"
+    },
+    "85": {
+      "observed": "O",
+      "predicted_without_code": "O"
+    },
+    "94": {
+      "observed": "D",
+      "predicted_without_code": "D"
+    },
+    "95": {
+      "observed": "G",
+      "predicted_without_code": "G"
+    },
+    "96": {
+      "observed": "A",
+      "predicted_without_code": "A"
+    }
+  },
+  "total_cipher_positions": 51,
+  "positions_aligned_to_pencil": 34,
+  "positions_read_using_pencil_only": 43,
+  "positions_read_after_grid_projection": 47,
+  "independent_may_telegrams": [
+    {
+      "source": "CEHM 13155, CMXV.33.3231.1-2",
+      "cipher": [
+        66,
+        51,
+        67,
+        22,
+        65,
+        13,
+        55,
+        82,
+        67,
+        29,
+        16,
+        62,
+        82
+      ],
+      "output_from_june_pencil_and_grid": "ALING[13]ONI[29]AEN",
+      "positions_read_before_name_completion": 11,
+      "completion_with_bonilla_values": "ALINGBONILLAEN"
+    },
+    {
+      "source": "CEHM 13156, CMXV.33.3231.2-2, 16 May 1914",
+      "cipher": [
+        66,
+        51,
+        67,
+        22,
+        15,
+        63,
+        85,
+        22,
+        17,
+        29,
+        96,
+        11,
+        25,
+        24,
+        85
+      ],
+      "output_from_june_pencil_and_grid": "ALING[63]ONI[29]ACOMO",
+      "positions_read_before_name_completion": 13,
+      "completion_with_bonilla_values": "ALINGBONILLACOMO"
+    }
+  ],
+  "values_from_repeated_bonilla_reading": {
+    "13": "B",
+    "63": "B",
+    "29": "LL"
+  },
+  "independent_march_telegram": {
+    "source": "CEHM 13105, CMXV.31.3092.3-6, 3 March 1914",
+    "checks": [
+      {
+        "cipher": [
+          51,
+          17,
+          13,
+          92,
+          36,
+          39,
+          66,
+          14,
+          12,
+          22
+        ],
+        "before_march_values": "LIBER[39]ADEN",
+        "after_march_values": "LIBERTADEN"
+      },
+      {
+        "cipher": [
+          31,
+          66,
+          13,
+          92,
+          31,
+          34,
+          20,
+          66,
+          36,
+          96,
+          14,
+          92,
+          36,
+          55
+        ],
+        "before_march_values": "[31]ABE[31]UPARADERO",
+        "after_march_values": "SABESUPARADERO"
+      }
+    ],
+    "values_from_march_reading": {
+      "31": "S",
+      "39": "T"
+    },
+    "other_values_for_the_march_text": {
+      "30": "Y",
+      "69": "CH",
+      "98": "F"
+    },
+    "full_coded_text": [
+      {
+        "cipher": [
+          66,
+          31,
+          34,
+          52,
+          39,
+          25,
+          64,
+          16,
+          13,
+          16,
+          34,
+          69,
+          92
+        ],
+        "output": "ASUNTODABAUCHE"
+      },
+      {
+        "cipher": [
+          62,
+          31,
+          92,
+          97,
+          52,
+          64,
+          17,
+          32,
+          67,
+          64,
+          34,
+          85,
+          98,
+          34,
+          62
+        ],
+        "output": "ESEINDIVIDUOFUE"
+      },
+      {
+        "cipher": [
+          51,
+          17,
+          13,
+          92,
+          36,
+          39,
+          66,
+          14,
+          12,
+          22
+        ],
+        "output": "LIBERTADEN"
+      },
+      {
+        "cipher": [
+          31,
+          66,
+          13,
+          92,
+          31,
+          34,
+          20,
+          66,
+          36,
+          96,
+          14,
+          92,
+          36,
+          55
+        ],
+        "output": "SABESUPARADERO"
+      },
+      {
+        "cipher": [
+          25,
+          98,
+          97,
+          61,
+          17,
+          16,
+          51
+        ],
+        "output": "OFICIAL"
+      },
+      {
+        "cipher": [
+          31,
+          17,
+          55,
+          52,
+          30,
+          51,
+          67,
+          13,
+          62,
+          36,
+          39,
+          66,
+          14,
+          64,
+          92
+        ],
+        "output": "SIONYLIBERTADDE"
+      },
+      {
+        "cipher": [
+          67,
+          52,
+          14,
+          97,
+          32,
+          17,
+          64,
+          34,
+          25,
+          50,
+          85,
+          36
+        ],
+        "output": "INDIVIDUOPOR"
+      }
+    ]
+  },
+  "verified_key": {
+    "10": "H",
+    "11": "C",
+    "12": "E",
+    "13": "B",
+    "14": "D",
+    "15": "G",
+    "16": "A",
+    "17": "I",
+    "19": "C",
+    "20": "P",
+    "21": "L",
+    "22": "N",
+    "24": "M",
+    "25": "O",
+    "27": "P",
+    "28": "Ñ",
+    "29": "LL",
+    "31": "S",
+    "32": "V",
+    "34": "U",
+    "36": "R",
+    "39": "T",
+    "50": "P",
+    "51": "L",
+    "52": "N",
+    "54": "M",
+    "55": "O",
+    "57": "P",
+    "58": "Ñ",
+    "60": "H",
+    "61": "C",
+    "62": "E",
+    "63": "B",
+    "64": "D",
+    "65": "G",
+    "66": "A",
+    "67": "I",
+    "69": "C",
+    "80": "P",
+    "81": "L",
+    "82": "N",
+    "84": "M",
+    "85": "O",
+    "87": "P",
+    "88": "Ñ",
+    "90": "H",
+    "91": "C",
+    "92": "E",
+    "94": "D",
+    "95": "G",
+    "96": "A",
+    "97": "I",
+    "99": "C"
+  },
+  "verified_output": [
+    "CAOACOMPAÑEAUD",
+    "CAMPAÑTE[33]A[37]AS",
+    "PELIGRO",
+    "VENGADICHOGENERAL"
+  ],
+  "positions_read_after_archival_checks": 49,
+  "unresolved_june_values": [
+    33,
+    37
+  ],
+  "surname_hypothesis": {
+    "assumed_values": {
+      "33": "RR",
+      "37": "Z"
+    },
+    "output": "CAMPAÑTERRAZAS"
+  },
+  "digraph_model": {
+    "first_row": [
+      "H",
+      "C",
+      "E",
+      "B",
+      "D",
+      "G",
+      "A",
+      "I",
+      "F",
+      "CH"
+    ],
+    "output_if_99_is_CH": [
+      "CHAOACOMPAÑEAUD",
+      "CAMPAÑTE[33]A[37]AS",
+      "PELIGRO",
+      "VENGADICHHOGENERAL"
+    ]
+  }
+}

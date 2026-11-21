@@ -1,0 +1,138 @@
+Two coded telegrams from the Pancho Villa correspondence, 1914
+Ashton Wallen's research workspace, 20 November 2026
+
+JUNE 15 — FIDEL ÁVILA TO FRANCISCO VILLA, TORREÓN
+
+Centro de Estudios de Historia de México (CEHM), Archivo Federico González
+Garza, CMXV.34.3344.1, record 13195. Typewritten telegram with four passages
+in numbers and a partial pencilled reading on the reverse.
+
+Catalogue: https://www.cehm.org.mx/Buscador/FichaBasica/13195?Tipo=A
+Front: https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMXV/34/3344/1/CMXV.34.3344.1.0001.jpg
+Reverse: https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMXV/34/3344/1/CMXV.34.3344.1.0002.jpg
+
+Coded groups, preserving the order of the numbers on the front:
+
+  99 16 85 66 61 55 24 87 96 28 12 66 34 94
+  61 96 84 20 16 28 39 12 33 16 37 96 31
+  50 62 51 67 95 36 85
+  32 12 82 15 66 14 67 99 10 85 65 12 22 92 36 16 21
+
+Reading with the pencil-derived letter assignments and checked additions:
+
+  CAOACOMPAÑEAUD
+  CAMPAÑTE[33]A[37]AS
+  PELIGRO
+  VENGADICHOGENERAL
+
+Normalized Spanish reading with supplied text in brackets:
+
+  Juzgo de alta conveniencia que Chao acompañe a Ud. durante campañ[a].
+  Te[rr]a[z]as no se da cuenta [del] peligro [que] entraña que venga dicho
+  general. Salúdolo afectuosamente. El Gob. Militar, F. Ávila.
+
+  I think it highly advisable that Chao accompany you on the campaign.
+  [Probably Terrazas] does not realize the danger posed by that general's
+  coming. I send you my warm regards.
+
+The unverified values are 33 = RR and 37 = Z. Ordinary R already occurs
+at 36. Terrazas is a strong fit, and Silvestre Terrazas was associated
+with both Ávila and Chao. The identity of General Manuel Chao is supported
+by his telegram from Torreón of the same date, printed in the appendix
+to Villa's manifesto, pp. 54–55. It says he had joined Villa's division.
+
+Manifesto, p. 55: https://upload.wikimedia.org/wikipedia/commons/f/f0/Manifesto_addressed_by_General_Francisco_Villa_to_the_nation%2C_and_documents_justifying_the_disavowal_of_Venustiano_Carranza_as_first_chief_of_the_revolution_%28IA_manifestoaddress00villrich%29.pdf#page=59
+Torreón context: https://www.inehrm.gob.mx/es/inehrm/Los_inutiles_arreglos_Las_conferencias_de_Torreon
+
+HOW THE KEY WAS CHECKED
+
+The pencil notes supply parts of ACOMPAÑE A UD., CAMPAÑA, PELIGRO and
+VENGA DICHO. They anchor 34 of the 51 groups after correcting the restored
+final A of CAMPAÑA. Reusing those values reads 43 groups. Tens digits 1, 6
+and 9 share one row of values, and 2, 5 and 8 share another. A third row
+contains the observed codes in the 30s. Projecting across the matching
+rows gives 47 groups and produces the unannotated word GENERAL.
+
+Two telegrams from Villa to Ávila in May (CEHM 13155 and 13156) give
+AL ING. [13]ONI[29]A EN and AL ING. [63]ONI[29]A COMO from the June-derived
+key. Both independently fit AL ING. BONILLA. This supplies B for 13 and 63,
+agreeing with the row grouping, and the digraph LL for 29. Manuel Bonilla
+was an engineer and was documented by July as a delegate for Villa's side.
+
+13155: https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMXV/33/3231/1-2/CMXV.33.3231.1-2.0001.jpg
+13156: https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMXV/33/3231/2-2/CMXV.33.3231.2-2.0001.jpg
+Bonilla: https://elmirador.sct.gob.mx/secretarios/ingeniero-manuel-bonilla-1911-1912-1
+
+The March telegram described below yields LIBER[39]AD EN and
+[31]ABE [31]U PARADERO before adding two values. The readings LIBERTAD EN
+and SABE SU PARADERO give 39 = T and 31 = S, bringing the June reading to
+49 of 51 groups. The latter value also rejects the plausible alternative
+of merging the 30s and 50s, since 31 = S while 51 = L.
+
+MARCH 3 — FRANCISCO VILLA TO FEDERICO GONZÁLEZ GARZA, CIUDAD JUÁREZ
+
+CEHM, CMXV.31.3092.3-6, record 13105. The handwritten date carries a
+correction. The preceding typescript is dated March 2 and the associated
+March 3 reply acknowledges a message in cipher about a pending
+international matter.
+
+Scan: https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMXV/31/3092/3-6/CMXV.31.3092.3-6.0001.jpg
+Reply: https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMXV/31/3092/6-6/CMXV.31.3092.6-6.0001.jpg
+
+The message directs González Garza to say, if asked, that Gustav Bauch
+had been released in Ciudad Juárez and that his whereabouts were unknown.
+Villa also asks that the imprisonment and release be put on official
+record, in case of what might happen. The cipher gives ASUNTO DA BAUCHE
+on the likely CH assignment, with DA apparently standing for DE. Bauch
+was the subject of a U.S. State Department inquiry. The case and the
+official account that he was detained and released are already documented.
+
+There are 86 numeric groups in seven passages, reproduced with their
+decoded letters in decode-result.json. The accompanying evidence note
+context/march-bauch-verification.md shows the complete Spanish reading,
+including the clear words between the coded passages.
+
+The March surname supports 69 = CH. By the tens-digit pattern 99 may
+also represent CH, reading CHAO exactly in June, with a duplicated H in
+DICHHO later in the same telegram. The pencil-based reading uses 99 = C
+for DICHO and spells the opening name CAO. The CH model fills the first
+row with exactly the first ten units of the period cipher alphabet
+(A, B, C, CH, D, E, F, G, H, I). The documented use of separate cells for
+CH, LL and RR in contemporary grids supports this alternative. The next
+row of this key has two apparent P columns, so distinct values within a
+row cannot be assumed. No independent reading of 99 distinguishes the
+two possibilities.
+
+Comparative grids, Roberto R. Narváez, figures 13–16:
+https://www.scielo.org.mx/scielo.php?lng=es&nrm=iso&pid=S2448-65312025000400841&script=sci_arttext_plus&tlng=es#f15
+
+In published diplomatic correspondence, Villa told Carranza on March 2
+that a dossier in Juárez recorded Bauch's release. Fabela relayed that
+release account to U.S. Consul Frederick Simpich on March 4. The March 3
+telegram records Villa's instructions to his own official between those
+messages. A later U.S. agent's report said the facts pointed to execution
+in Juárez. Villa's telegram establishes the account he instructed his
+official to give and document. Bauch's actual fate and the origin or
+accuracy of the dossier require separate evidence.
+
+Diplomatic documents collected by Isidro Fabela:
+https://www.antorcha.net/biblioteca_virtual/historia/diplomatica/23.html
+Investigating commission report, p. 12, reproducing the separate March 2
+Villa-to-Carranza telegram and the March 4 acknowledgment of that wire:
+https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMXV/34/3315/1/CMXV.34.3315.1.0013.jpg
+Fabela's March 4 note in El Libro Rojo, section IV, item 3, pp. 33–34:
+https://www.academia.edu/122082870/El_Libro_Rojo_un_manual_de_ajedrez_diplom%C3%A1tico_para_tiempos_convulsos_Pr%C3%B3logo_
+Villa's public account, reported March 2:
+https://oregonnews.uoregon.edu/lccn/sn96088107/1914-03-02/ed-1/seq-1/
+
+The public Cyphersolver catalogue lists both shelfmarks as unresolved.
+No published reading of either exact telegram surfaced in the sources
+checked. This search did not cover every printed Villa correspondence
+edition or unpublished archive transcription.
+https://cyphersolver.com/solve/1462.html
+
+REPRODUCTION
+
+Run `python -X utf8 decode.py` from this directory. It prints source
+transcriptions, intermediate readings and the final accountable key in
+JSON. A saved run accompanies this note as decode-result.json.
