@@ -1,6 +1,6 @@
 # Two coded telegrams from the Pancho Villa correspondence
 
-Ashton Wallen · November 21, 2026
+Ashton Allen · November 21, 2026
 
 These two telegrams from 1914 use the same numeric cipher. The working key was reconstructed from a partial pencil reading on the June telegram, then checked against two May telegrams and extended using the March telegram. This repository gives the proposed readings for [Cyphersolver catalogue entry 1462](https://cyphersolver.com/solve/1462.html).
 
