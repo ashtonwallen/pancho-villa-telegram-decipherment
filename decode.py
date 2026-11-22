@@ -41,6 +41,28 @@ MARCH_BLOCKS = (
     ((67, 52, 14, 97, 32, 17, 64, 34, 25, 50, 85, 36), 'INDIVIDUOPOR'),
 )
 
+# Word divisions are editorial. Each entry gives the number of written groups,
+# the spelling used for filing, and the reason if the word is counted as a hole.
+JUNE_WORDS = (
+    ((3, 'Chao', 'CAO with 99=C and CHAO with 99=CH.'),
+     (8, 'acompañe', None), (1, 'a', None), (2, 'Ud.', None)),
+    ((6, 'campaña', 'The cipher gives CAMPAÑ. The final A is supplied by the pencil note.'),
+     (7, 'Terrazas', 'Proposed from TE[33]A[37]AS. The values of 33 and 37 remain open.')),
+    ((7, 'peligro', None),),
+    ((5, 'venga', None), (5, 'dicho', None), (7, 'general', None)),
+)
+MARCH_WORDS = (
+    ((6, 'asunto', None), (2, 'de', 'The cipher gives DA.'),
+     (5, 'Bauche', None)),
+    ((3, 'ese', None), (9, 'individuo', None), (3, 'fue', None)),
+    ((8, 'libertad', None), (2, 'en', None)),
+    ((4, 'sabe', None), (2, 'su', None), (8, 'paradero', None)),
+    ((7, 'oficialmente', None),),
+    ((4, 'prisión', None), (1, 'y', None), (8, 'libertad', None),
+     (2, 'de', None)),
+    ((9, 'individuo', None), (3, 'por', None)),
+)
+
 
 def align_cribs():
     key = {}
@@ -109,6 +131,26 @@ def test_known_predictions(key, families):
     return results
 
 
+def audit_words(blocks, word_divisions, key, comparison_key, comparison_label):
+    records = []
+    for run, (block, words) in enumerate(zip(blocks, word_divisions, strict=True), 1):
+        start = 0
+        for width, word, hole in words:
+            codes = block[start:start + width]
+            if len(codes) != width:
+                raise ValueError(f'Invalid word span in run {run}: {word}')
+            start += width
+            records.append({
+                'run': run, 'cipher': codes, 'word': word,
+                'literal_output': decode_block(codes, key),
+                comparison_label: decode_block(codes, comparison_key),
+                'hole': hole,
+            })
+        if start != len(block):
+            raise ValueError(f'Word spans do not cover run {run}')
+    return records
+
+
 def main():
     literal = align_cribs()
     families, agreements = digit_families(literal)
@@ -160,6 +202,35 @@ def main():
     })[0])
     first_row = [digraph_model[10 + column] for column in range(10)]
     assert set(first_row) == set(('A', 'B', 'C', 'CH', 'D', 'E', 'F', 'G', 'H', 'I'))
+    alternate = verified | {99: 'CH'}
+    assert all(decode_block(block, alternate) == decode_block(block, digraph_model)
+               for block in BLOCKS)
+    june_words = audit_words(BLOCKS, JUNE_WORDS, verified, alternate, 'output_if_99_is_CH')
+    march_words = audit_words(
+        [block for block, _ in MARCH_BLOCKS], MARCH_WORDS, march_key, may_key,
+        'output_before_march_values',
+    )
+    june_codes = sorted({code for block in BLOCKS for code in block})
+    june_evidence = {}
+    for code in june_codes:
+        if code == 99:
+            origin = 'pencil under the DICHO alignment, with an alternate grid reading'
+        elif code in literal:
+            origin = 'June pencil'
+        elif code in projected:
+            origin = 'projected from the June grid'
+        elif code in bonilla_values:
+            origin = 'inferred from the May telegrams'
+        elif code in march_values:
+            origin = 'inferred from the March telegram'
+        else:
+            origin = 'unresolved'
+        june_evidence[code] = {
+            'value': verified.get(code),
+            'basis': origin,
+            'occurrences': sum(block.count(code) for block in BLOCKS),
+        }
+    june_evidence[99]['alternate_value'] = 'CH'
     result = {
         'source': SOURCE,
         'cipher_blocks': BLOCKS,
@@ -179,6 +250,7 @@ def main():
         'values_from_repeated_bonilla_reading': bonilla_values,
         'independent_march_telegram': {
             'source': 'CEHM 13105, CMXV.31.3092.3-6, 3 March 1914',
+            'test_type': 'Partial reading before March additions and consistency check after them.',
             'checks': march_checks,
             'values_from_march_reading': march_values,
             'other_values_for_the_march_text': march_reading_values,
@@ -188,6 +260,27 @@ def main():
         'verified_output': decoded,
         'positions_read_after_archival_checks': sum(code in verified for block in BLOCKS for code in block),
         'unresolved_june_values': sorted({code for block in BLOCKS for code in block if code not in verified}),
+        'june_group_evidence': june_evidence,
+        'word_counts': {
+            'june': {
+                'total': len(june_words),
+                'sure_with_preferred_reading': sum(word['hole'] is None for word in june_words),
+                'sure_under_both_99_readings': sum(
+                    word['hole'] is None and word['literal_output'] == word['output_if_99_is_CH']
+                    for word in june_words
+                ),
+                'words': june_words,
+            },
+            'march': {
+                'total': len(march_words),
+                'sure_under_march_fitted_key': sum(word['hole'] is None for word in march_words),
+                'sure_before_march_values': sum(
+                    word['hole'] is None and word['literal_output'] == word['output_before_march_values']
+                    for word in march_words
+                ),
+                'words': march_words,
+            },
+        },
         'surname_hypothesis': {
             'assumed_values': surname_values,
             'output': decode_block(BLOCKS[1], verified | surname_values),

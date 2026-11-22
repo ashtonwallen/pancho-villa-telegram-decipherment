@@ -4,17 +4,17 @@
 
 ## Cipher transcription and reading
 
-The following table gives each numeric run in manuscript order. Spaces in the Spanish are editorial. The decoded surname is written **BAUCHE**. Contemporary diplomatic sources identify the person as **Gustav Bauch**.
+The following table gives each numeric run in manuscript order. A slash marks a physical line break. Spaces in the Spanish are editorial. The decoded surname is written **BAUCHE**. Contemporary diplomatic sources identify the person as **Gustav Bauch**.
 
 | Run | Written digits | Decoded letters |
 | --- | --- | --- |
-| 1 | `66 31 34 52 39 25 64 16 13 16 34 69 92` | `ASUNTO DA BAUCHE` |
-| 2 | `62 31 92 97 52 64 17 32 67 64 34 85 98 34 62` | `ESE INDIVIDUO FUE` |
-| 3 | `51 17 13 92 36 39 66 14 12 22` | `LIBERTAD EN` |
-| 4 | `31 66 13 92 31 34 20 66 36 96 14 92 36 55` | `SABE SU PARADERO` |
+| 1 | `66 31 34 52 39 25 / 64 16 13 16 34 69 92` | `ASUNTO DA BAUCHE` |
+| 2 | `62 31 92 97 52 64 17 32 67 / 64 34 85 98 34 62` | `ESE INDIVIDUO FUE` |
+| 3 | `51 17 13 92 36 39 66 / 14 12 22` | `LIBERTAD EN` |
+| 4 | `31 66 13 92 31 / 34 20 66 36 96 14 92 36 55` | `SABE SU PARADERO` |
 | 5 | `25 98 97 61 17 16 51` | `OFICIAL` |
-| 6 | `31 17 55 52 30 51 67 13 62 36 39 66 14 64 92` | `SIÓN Y LIBERTAD DE` |
-| 7 | `67 52 14 97 32 17 64 34 25 50 85 36` | `INDIVIDUO POR` |
+| 6 | `31 17 / 55 52 30 51 67 13 62 36 39 66 14 64 92` | `SIÓN Y LIBERTAD DE` |
+| 7 | `67 52 / 14 97 32 17 64 34 25 50 85 36` | `INDIVIDUO POR` |
 
 The manuscript combines plaintext and digits within several sentences and within individual words. Here, bold indicates recovered text and square brackets mark editorial restoration.
 
@@ -22,9 +22,19 @@ The manuscript combines plaintext and digits within several sentences and within
 
 > Regarding the Bauch matter, please state, if questioned, that the man was released in Ciudad Juárez and that his whereabouts are unknown. It is also advisable that his imprisonment and release be officially on record, in case of what might happen. Gen. Francisco Villa.
 
-The unresolved vowel in “asunto d[e] Bauche” is written as `16` in the scan. That code gives A elsewhere, including twice in this telegram and in independently deciphered text. `64=D` is also attested again in `INDIVIDUO` and `LIBERTAD DE`. The first word of the request's temporal clause is split across lines as `cu` / `ando`. The faded word following `los` is read as `interroguen`.
+The opening vowel in “asunto d[e] Bauche” is written as `16` in the scan. That code gives A elsewhere, including later in the same run. `64=D` is also attested again in `INDIVIDUO` and `LIBERTAD DE`. The first word of the request's temporal clause is split across lines as `cu` / `ando`. The faded word following `los` is read contextually as `interroguen`.
 
 Villa asked González Garza to say, when questioned, that the man was released in Ciudad Juárez and his whereabouts were unknown. He also told González Garza to make sure the imprisonment and release went on the official record in case of what might happen. The instruction does not establish whether anyone was released, what the record already contained, when it was made, or who was responsible for Bauch’s disappearance.
+
+## Sure cipher-word count
+
+The March-fitted reading supports **17 of 18** cipher-bearing words. The sole hole is the first preposition, edited to `d[e]` from the literal `DA` (`64 16`). The count retains the literal surname `BAUCHE`, which relies on contextual `69=CH` and whose identification with Bauch is supported by the parallel reports. Requiring an independent match for that particular group gives 16 of 18 and adds `BAUCHE` to the holes.
+
+`OFICIAL` plus clear `mente` and clear `pri` plus `SIÓN` each count as one cipher-bearing word. The six complete words before adding any March-derived values are `INDIVIDUO` twice, `EN`, `PARADERO`, `DE` after the second `LIBERTAD`, and `POR`. The other March words depend on at least one March-derived value or include the `DA` hole. The [reproducible output](../decode-result.json) gives the exact groups and both outputs for every word.
+
+## Image check
+
+All 86 written groups in the seven runs were checked visually against the CEHM image. The first run wraps after `25` and the next line reads `64 16 13 16 34 69 92`. Both appearances of `16` are visible. The date's first digit is overwritten, and the dated reply supports March 3. The catalogue's reading grade remains pending.
 
 ## Independent diplomatic corroboration
 
@@ -41,4 +51,4 @@ The original adjacent reply is direct evidence that the intended recipient recei
 
 ## Values supported by the March text
 
-`LIBERTAD EN` independently yields `39=T` and `SABE SU PARADERO` independently yields `31=S`. The spelling `BAUCHE` supports the digraph `69=CH`. The June expression `DICHO` has `99` immediately followed by `10=H`, supporting `99=C` there and making June's `CAO` an editorial identification with Manuel Chao. This is a reason to check digit-family predictions against the actual document. Other March values confirmed by repeated words include `64=D`, `52=N`, and `97=I`. `98=F` appears in `FUE` and `OFICIAL`. `30=Y` completes `PRISIÓN Y LIBERTAD`. Neither `33` nor `37` appears in this March telegram. The May holdouts independently support another Spanish digraph, `29=LL`.
+The June pencil and grid and the May `BONILLA` comparisons supply the starting key. In March, the partial forms `LIBER[39]AD EN` and `[31]ABE [31]U PARADERO` support `39=T` and `31=S`. Those values also apply to June. The March reading replaces the starting grid's `69=C` with `69=CH` in `BAUCHE`. It also uses `98=F` in `FUE` and `OFICIAL` and `30=Y` in `PRISIÓN Y LIBERTAD`. Reproducing all seven March runs after fitting those five values is a consistency check. Neither `33` nor `37` occurs in March.

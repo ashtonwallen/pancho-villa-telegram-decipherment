@@ -27,7 +27,7 @@ Reading with the pencil-derived letter assignments and checked additions:
 
 Normalized Spanish reading with supplied text in brackets:
 
-  Juzgo de alta conveniencia que Chao acompañe a Ud. durante campañ[a].
+  Juzgo de alta conveniencia que C[h]ao acompañe a Ud. durante campañ[a].
   Te[rr]a[z]as no se da cuenta [del] peligro [que] entraña que venga dicho
   general. Salúdolo afectuosamente. El Gob. Militar, F. Ávila.
 
@@ -35,8 +35,8 @@ Normalized Spanish reading with supplied text in brackets:
   [Probably Terrazas] does not realize the danger posed by that general's
   coming. I send you my warm regards.
 
-The unverified values are 33 = RR and 37 = Z. Ordinary R already occurs
-at 36. Terrazas is a strong fit, and Silvestre Terrazas was associated
+The proposed values are 33 = RR and 37 = Z. Ordinary R already occurs
+at 36. Terrazas fits the pattern, and Silvestre Terrazas was associated
 with both Ávila and Chao. The identity of General Manuel Chao is supported
 by his telegram from Torreón of the same date, printed in the appendix
 to Villa's manifesto, pp. 54–55. It says he had joined Villa's division.
@@ -69,6 +69,15 @@ and SABE SU PARADERO give 39 = T and 31 = S, bringing the June reading to
 49 of 51 groups. The latter value also rejects the plausible alternative
 of merging the 30s and 50s, since 31 = S while 51 = L.
 
+The complete archive transcription, clear-text translation, and list of
+value sources are in june-telegram.md. The pencil-based reading supports
+7 of 10 cipher-bearing words. The holes are Chao (CAO/CHAO), campaña
+(CAMPAÑ), and proposed Terrazas (TE[33]A[37]AS). The count enforcing both
+readings of 99 is 6 of 10 and also treats dicho as a hole. The reverse
+pencil independently gives dicho. The wholly supplied del and que fall
+outside the count. All 51 numbers and the pencil were visually checked
+against the CEHM front and reverse.
+
 MARCH 3 — FRANCISCO VILLA TO FEDERICO GONZÁLEZ GARZA, CIUDAD JUÁREZ
 
 CEHM, CMXV.31.3092.3-6, record 13105. The handwritten date carries a
@@ -88,7 +97,14 @@ was the subject of a U.S. State Department inquiry. The case and the
 official account that he was detained and released are already documented.
 
 There are 86 numeric groups in seven passages, reproduced with their
-decoded letters in decode-result.json. The accompanying evidence note
+decoded letters in decode-result.json. All 86 groups were checked
+against the CEHM image. The complete output is a consistency check using
+31=S, 39=T, 30=Y, 69=CH, and 98=F from the March telegram itself. The
+March-fitted reading supports 17 of 18 cipher-bearing words, with DA
+edited to d[e] as the sole hole. The count includes BAUCHE under the
+March-derived value for 69 and counts each word that mixes clear text
+and cipher once. Six words read before adding any March values.
+The accompanying evidence note
 context/march-bauch-verification.md shows the complete Spanish reading,
 including the clear words between the coded passages.
 
@@ -133,6 +149,7 @@ https://cyphersolver.com/solve/1462.html
 
 REPRODUCTION
 
-Run `python -X utf8 decode.py` from this directory. It prints source
-transcriptions, intermediate readings and the final accountable key in
-JSON. A saved run accompanies this note as decode-result.json.
+Run `python -X utf8 decode.py` from this directory. It prints cipher
+transcriptions, intermediate readings, each June group's provenance, and
+word-level counts in JSON. A saved run accompanies this note as
+decode-result.json. Catalogue reading grades remain pending.

@@ -340,6 +340,7 @@
   },
   "independent_march_telegram": {
     "source": "CEHM 13105, CMXV.31.3092.3-6, 3 March 1914",
+    "test_type": "Partial reading before March additions and consistency check after them.",
     "checks": [
       {
         "cipher": [
@@ -577,6 +578,584 @@
     33,
     37
   ],
+  "june_group_evidence": {
+    "10": {
+      "value": "H",
+      "basis": "June pencil",
+      "occurrences": 1
+    },
+    "12": {
+      "value": "E",
+      "basis": "June pencil",
+      "occurrences": 4
+    },
+    "14": {
+      "value": "D",
+      "basis": "June pencil",
+      "occurrences": 1
+    },
+    "15": {
+      "value": "G",
+      "basis": "June pencil",
+      "occurrences": 1
+    },
+    "16": {
+      "value": "A",
+      "basis": "June pencil",
+      "occurrences": 4
+    },
+    "20": {
+      "value": "P",
+      "basis": "June pencil",
+      "occurrences": 1
+    },
+    "21": {
+      "value": "L",
+      "basis": "projected from the June grid",
+      "occurrences": 1
+    },
+    "22": {
+      "value": "N",
+      "basis": "projected from the June grid",
+      "occurrences": 1
+    },
+    "24": {
+      "value": "M",
+      "basis": "June pencil",
+      "occurrences": 1
+    },
+    "28": {
+      "value": "Ñ",
+      "basis": "June pencil",
+      "occurrences": 2
+    },
+    "31": {
+      "value": "S",
+      "basis": "inferred from the March telegram",
+      "occurrences": 1
+    },
+    "32": {
+      "value": "V",
+      "basis": "June pencil",
+      "occurrences": 1
+    },
+    "33": {
+      "value": null,
+      "basis": "unresolved",
+      "occurrences": 1
+    },
+    "34": {
+      "value": "U",
+      "basis": "June pencil",
+      "occurrences": 1
+    },
+    "36": {
+      "value": "R",
+      "basis": "June pencil",
+      "occurrences": 2
+    },
+    "37": {
+      "value": null,
+      "basis": "unresolved",
+      "occurrences": 1
+    },
+    "39": {
+      "value": "T",
+      "basis": "inferred from the March telegram",
+      "occurrences": 1
+    },
+    "50": {
+      "value": "P",
+      "basis": "June pencil",
+      "occurrences": 1
+    },
+    "51": {
+      "value": "L",
+      "basis": "June pencil",
+      "occurrences": 1
+    },
+    "55": {
+      "value": "O",
+      "basis": "June pencil",
+      "occurrences": 1
+    },
+    "61": {
+      "value": "C",
+      "basis": "June pencil",
+      "occurrences": 2
+    },
+    "62": {
+      "value": "E",
+      "basis": "June pencil",
+      "occurrences": 1
+    },
+    "65": {
+      "value": "G",
+      "basis": "projected from the June grid",
+      "occurrences": 1
+    },
+    "66": {
+      "value": "A",
+      "basis": "June pencil",
+      "occurrences": 3
+    },
+    "67": {
+      "value": "I",
+      "basis": "June pencil",
+      "occurrences": 2
+    },
+    "82": {
+      "value": "N",
+      "basis": "June pencil",
+      "occurrences": 1
+    },
+    "84": {
+      "value": "M",
+      "basis": "June pencil",
+      "occurrences": 1
+    },
+    "85": {
+      "value": "O",
+      "basis": "June pencil",
+      "occurrences": 3
+    },
+    "87": {
+      "value": "P",
+      "basis": "June pencil",
+      "occurrences": 1
+    },
+    "92": {
+      "value": "E",
+      "basis": "projected from the June grid",
+      "occurrences": 1
+    },
+    "94": {
+      "value": "D",
+      "basis": "June pencil",
+      "occurrences": 1
+    },
+    "95": {
+      "value": "G",
+      "basis": "June pencil",
+      "occurrences": 1
+    },
+    "96": {
+      "value": "A",
+      "basis": "June pencil",
+      "occurrences": 3
+    },
+    "99": {
+      "value": "C",
+      "basis": "pencil under the DICHO alignment, with an alternate grid reading",
+      "occurrences": 2,
+      "alternate_value": "CH"
+    }
+  },
+  "word_counts": {
+    "june": {
+      "total": 10,
+      "sure_with_preferred_reading": 7,
+      "sure_under_both_99_readings": 6,
+      "words": [
+        {
+          "run": 1,
+          "cipher": [
+            99,
+            16,
+            85
+          ],
+          "word": "Chao",
+          "literal_output": "CAO",
+          "output_if_99_is_CH": "CHAO",
+          "hole": "CAO with 99=C and CHAO with 99=CH."
+        },
+        {
+          "run": 1,
+          "cipher": [
+            66,
+            61,
+            55,
+            24,
+            87,
+            96,
+            28,
+            12
+          ],
+          "word": "acompañe",
+          "literal_output": "ACOMPAÑE",
+          "output_if_99_is_CH": "ACOMPAÑE",
+          "hole": null
+        },
+        {
+          "run": 1,
+          "cipher": [
+            66
+          ],
+          "word": "a",
+          "literal_output": "A",
+          "output_if_99_is_CH": "A",
+          "hole": null
+        },
+        {
+          "run": 1,
+          "cipher": [
+            34,
+            94
+          ],
+          "word": "Ud.",
+          "literal_output": "UD",
+          "output_if_99_is_CH": "UD",
+          "hole": null
+        },
+        {
+          "run": 2,
+          "cipher": [
+            61,
+            96,
+            84,
+            20,
+            16,
+            28
+          ],
+          "word": "campaña",
+          "literal_output": "CAMPAÑ",
+          "output_if_99_is_CH": "CAMPAÑ",
+          "hole": "The cipher gives CAMPAÑ. The final A is supplied by the pencil note."
+        },
+        {
+          "run": 2,
+          "cipher": [
+            39,
+            12,
+            33,
+            16,
+            37,
+            96,
+            31
+          ],
+          "word": "Terrazas",
+          "literal_output": "TE[33]A[37]AS",
+          "output_if_99_is_CH": "TE[33]A[37]AS",
+          "hole": "Proposed from TE[33]A[37]AS. The values of 33 and 37 remain open."
+        },
+        {
+          "run": 3,
+          "cipher": [
+            50,
+            62,
+            51,
+            67,
+            95,
+            36,
+            85
+          ],
+          "word": "peligro",
+          "literal_output": "PELIGRO",
+          "output_if_99_is_CH": "PELIGRO",
+          "hole": null
+        },
+        {
+          "run": 4,
+          "cipher": [
+            32,
+            12,
+            82,
+            15,
+            66
+          ],
+          "word": "venga",
+          "literal_output": "VENGA",
+          "output_if_99_is_CH": "VENGA",
+          "hole": null
+        },
+        {
+          "run": 4,
+          "cipher": [
+            14,
+            67,
+            99,
+            10,
+            85
+          ],
+          "word": "dicho",
+          "literal_output": "DICHO",
+          "output_if_99_is_CH": "DICHHO",
+          "hole": null
+        },
+        {
+          "run": 4,
+          "cipher": [
+            65,
+            12,
+            22,
+            92,
+            36,
+            16,
+            21
+          ],
+          "word": "general",
+          "literal_output": "GENERAL",
+          "output_if_99_is_CH": "GENERAL",
+          "hole": null
+        }
+      ]
+    },
+    "march": {
+      "total": 18,
+      "sure_under_march_fitted_key": 17,
+      "sure_before_march_values": 6,
+      "words": [
+        {
+          "run": 1,
+          "cipher": [
+            66,
+            31,
+            34,
+            52,
+            39,
+            25
+          ],
+          "word": "asunto",
+          "literal_output": "ASUNTO",
+          "output_before_march_values": "A[31]UN[39]O",
+          "hole": null
+        },
+        {
+          "run": 1,
+          "cipher": [
+            64,
+            16
+          ],
+          "word": "de",
+          "literal_output": "DA",
+          "output_before_march_values": "DA",
+          "hole": "The cipher gives DA."
+        },
+        {
+          "run": 1,
+          "cipher": [
+            13,
+            16,
+            34,
+            69,
+            92
+          ],
+          "word": "Bauche",
+          "literal_output": "BAUCHE",
+          "output_before_march_values": "BAUCE",
+          "hole": null
+        },
+        {
+          "run": 2,
+          "cipher": [
+            62,
+            31,
+            92
+          ],
+          "word": "ese",
+          "literal_output": "ESE",
+          "output_before_march_values": "E[31]E",
+          "hole": null
+        },
+        {
+          "run": 2,
+          "cipher": [
+            97,
+            52,
+            64,
+            17,
+            32,
+            67,
+            64,
+            34,
+            85
+          ],
+          "word": "individuo",
+          "literal_output": "INDIVIDUO",
+          "output_before_march_values": "INDIVIDUO",
+          "hole": null
+        },
+        {
+          "run": 2,
+          "cipher": [
+            98,
+            34,
+            62
+          ],
+          "word": "fue",
+          "literal_output": "FUE",
+          "output_before_march_values": "[98]UE",
+          "hole": null
+        },
+        {
+          "run": 3,
+          "cipher": [
+            51,
+            17,
+            13,
+            92,
+            36,
+            39,
+            66,
+            14
+          ],
+          "word": "libertad",
+          "literal_output": "LIBERTAD",
+          "output_before_march_values": "LIBER[39]AD",
+          "hole": null
+        },
+        {
+          "run": 3,
+          "cipher": [
+            12,
+            22
+          ],
+          "word": "en",
+          "literal_output": "EN",
+          "output_before_march_values": "EN",
+          "hole": null
+        },
+        {
+          "run": 4,
+          "cipher": [
+            31,
+            66,
+            13,
+            92
+          ],
+          "word": "sabe",
+          "literal_output": "SABE",
+          "output_before_march_values": "[31]ABE",
+          "hole": null
+        },
+        {
+          "run": 4,
+          "cipher": [
+            31,
+            34
+          ],
+          "word": "su",
+          "literal_output": "SU",
+          "output_before_march_values": "[31]U",
+          "hole": null
+        },
+        {
+          "run": 4,
+          "cipher": [
+            20,
+            66,
+            36,
+            96,
+            14,
+            92,
+            36,
+            55
+          ],
+          "word": "paradero",
+          "literal_output": "PARADERO",
+          "output_before_march_values": "PARADERO",
+          "hole": null
+        },
+        {
+          "run": 5,
+          "cipher": [
+            25,
+            98,
+            97,
+            61,
+            17,
+            16,
+            51
+          ],
+          "word": "oficialmente",
+          "literal_output": "OFICIAL",
+          "output_before_march_values": "O[98]ICIAL",
+          "hole": null
+        },
+        {
+          "run": 6,
+          "cipher": [
+            31,
+            17,
+            55,
+            52
+          ],
+          "word": "prisión",
+          "literal_output": "SION",
+          "output_before_march_values": "[31]ION",
+          "hole": null
+        },
+        {
+          "run": 6,
+          "cipher": [
+            30
+          ],
+          "word": "y",
+          "literal_output": "Y",
+          "output_before_march_values": "[30]",
+          "hole": null
+        },
+        {
+          "run": 6,
+          "cipher": [
+            51,
+            67,
+            13,
+            62,
+            36,
+            39,
+            66,
+            14
+          ],
+          "word": "libertad",
+          "literal_output": "LIBERTAD",
+          "output_before_march_values": "LIBER[39]AD",
+          "hole": null
+        },
+        {
+          "run": 6,
+          "cipher": [
+            64,
+            92
+          ],
+          "word": "de",
+          "literal_output": "DE",
+          "output_before_march_values": "DE",
+          "hole": null
+        },
+        {
+          "run": 7,
+          "cipher": [
+            67,
+            52,
+            14,
+            97,
+            32,
+            17,
+            64,
+            34,
+            25
+          ],
+          "word": "individuo",
+          "literal_output": "INDIVIDUO",
+          "output_before_march_values": "INDIVIDUO",
+          "hole": null
+        },
+        {
+          "run": 7,
+          "cipher": [
+            50,
+            85,
+            36
+          ],
+          "word": "por",
+          "literal_output": "POR",
+          "output_before_march_values": "POR",
+          "hole": null
+        }
+      ]
+    }
+  },
   "surname_hypothesis": {
     "assumed_values": {
       "33": "RR",
